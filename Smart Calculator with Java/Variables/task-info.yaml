@@ -1,0 +1,17 @@
+type: edu
+files:
+  - name: src/calculator/Main.java
+    visible: true
+    learner_created: false
+  - name: src/calculator/SmartCalculator.java
+    visible: true
+    learner_created: false
+  - name: test/Test.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/42/stages/225/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 09 Dec 2026 13:10:47 UTC"
+record: -1
